@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>机场测速怎么看？晚高峰稳定性、断流与 AI 编程连接自测</title>
+<meta name="description" content="用同一网络对比白天和晚高峰，记录五次任务的完成数、中断次数和等待时间。可导出 CSV，排查测速很快但视频卡顿、编辑器超时的原因。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="机场测速怎么看？晚高峰稳定性、断流与 AI 编程连接自测">
+<meta property="og:description" content="用同一网络对比白天和晚高峰，记录五次任务的完成数、中断次数和等待时间。可导出 CSV，排查测速很快但视频卡顿、编辑器超时的原因。">
+<meta property="og:locale" content="zh_CN">
+<link rel="canonical" href="https://jichang-vpn-lab.github.io/best-vpn-for-china/vpn-speed-test.html">
+<meta property="og:url" content="https://jichang-vpn-lab.github.io/best-vpn-for-china/vpn-speed-test.html">
+<link rel="alternate" hreflang="zh-CN" href="https://jichang-vpn-lab.github.io/best-vpn-for-china/vpn-speed-test.html">
+<link rel="alternate" hreflang="en" href="https://jichang-vpn-lab.github.io/best-vpn-for-china/en-vpn-speed-test.html">
+<link rel="alternate" hreflang="x-default" href="https://jichang-vpn-lab.github.io/best-vpn-for-china/vpn-speed-test.html">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="guide.css">
+<script src="guide.js" defer></script>
+</head>
+<body>
+<header><div class="wrap">
+<a href="index.html" class="brand"><img src="mark.svg" width="36" height="36" alt="">机场指南</a>
+<nav aria-label="主导航"><a href="index.html">选购指南</a><a href="clash-subscription.html">订阅教程</a><a href="vpn-speed-test.html" aria-current="page">晚高峰自测</a></nav>
+<a href="en-vpn-speed-test.html" class="lang" lang="en">English</a>
+</div></header>
+<main>
+<div class="hero"><div class="wrap">
+<div class="copy"><h1>机场测速与<br>晚高峰稳定性自测</h1><p>测速显示很快，视频却频繁缓冲？用同一台设备做两轮相同任务，看看请求在哪一步中断。</p>
+<div class="buttons"><a class="action" href="#log">填写记录表</a><a href="clash-subscription.html">看订阅教程</a></div></div>
+<img class="plane" src="route.svg" alt="">
+</div></div>
+
+<article id="guide" class="wrap reading">
+<h2>做两轮，每轮重复 5 次</h2>
+<p>固定设备、网络、客户端、节点和测试任务。选一篇文档、一个视频片段，或让编辑器解释同一段公开示例代码。白天做五次，到了晚高峰再做五次。把网络中断次数与任务完成次数分开记，一次任务可能中断多次。</p>
+<p>从发出请求到看到第一段正文或第一帧画面，记下每次等待的秒数，填入平均值。如果一次都没成功，等待栏留空。</p>
+<form id="log" class="worksheet" onsubmit="return false"><fieldset><legend>白天</legend><div class="row"><label>完成数 / 5<input type="number" min="0" max="5" required></label><label>中断次数<input type="number" min="0" required></label><label>平均等待（秒）<input type="number" min="0" step="any"></label></div></fieldset>
+<fieldset><legend>晚高峰</legend><div class="row"><label>完成数 / 5<input type="number" min="0" max="5" required></label><label>中断次数<input type="number" min="0" required></label><label>平均等待（秒）<input type="number" min="0" step="any"></label></div></fieldset>
+<output aria-live="polite"></output><div class="buttons"><button type="button" disabled>导出 CSV</button><button type="reset" class="secondary">清空</button></div></form><p class="muted">这是手动记录表，不会自动发起测速。数据只在当前页面处理，离开前请导出留存。</p>
+<h2>测速很快，为什么还是卡？</h2>
+<p>下载峰值描述短时间内能传多少数据。看直播时，几秒的停顿就能打断播放。写代码时，第一行回复出现很快，整段回复仍可能中途断开。把「等多久」和「能否完成」分开记，才能看清差别。</p>
+<h2>拿到记录后怎么判断？</h2>
+<p>假设白天 5 次全部完成，晚上只完成 2 次。先保持设备和网络不变，换个节点再试 5 次。如果两个节点都慢，再切换手机热点，回到原节点复测。</p>
+<ol><li>换节点后恢复，记下两条线路的差异，另一天同一时段再试。</li><li>只有编辑器失败，浏览器正常，先核对该应用的代理设置。</li><li>如果提示账号无权限、额度不足或服务不可用，单独记录平台提示，不计为线路断流。</li></ol>
+<p>五次测试只能帮助定位问题。比较两家服务时，用相同任务和条件，各自保存一份记录，隔天再测。</p>
+</article>
+</main>
+<footer><div class="wrap">
+<p>个人维护的选购与使用指南。用量、价格和测试算例仅供参考。</p>
+<a href="https://github.com/jichang-vpn-lab/best-vpn-for-china">GitHub</a>
+</div></footer>
+</body></html>

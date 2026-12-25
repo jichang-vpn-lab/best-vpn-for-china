@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VPN speed test worksheet for evening slowdowns and timeouts</title>
+<meta name="description" content="Compare five real tasks during the day and at peak hours. Track completions, interruptions and first response times, then download your results as CSV.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="VPN speed test worksheet for evening slowdowns and timeouts">
+<meta property="og:description" content="Compare five real tasks during the day and at peak hours. Track completions, interruptions and first response times, then download your results as CSV.">
+<meta property="og:locale" content="en_US">
+<link rel="canonical" href="https://jichang-vpn-lab.github.io/best-vpn-for-china/en-vpn-speed-test.html">
+<meta property="og:url" content="https://jichang-vpn-lab.github.io/best-vpn-for-china/en-vpn-speed-test.html">
+<link rel="alternate" hreflang="zh-CN" href="https://jichang-vpn-lab.github.io/best-vpn-for-china/vpn-speed-test.html">
+<link rel="alternate" hreflang="en" href="https://jichang-vpn-lab.github.io/best-vpn-for-china/en-vpn-speed-test.html">
+<link rel="alternate" hreflang="x-default" href="https://jichang-vpn-lab.github.io/best-vpn-for-china/vpn-speed-test.html">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="guide.css">
+<script src="guide.js" defer></script>
+</head>
+<body>
+<header><div class="wrap">
+<a href="en.html" class="brand"><img src="mark.svg" width="36" height="36" alt="">Jichang Guide</a>
+<nav aria-label="Main"><a href="en.html">Guide</a><a href="en-clash-subscription.html">Setup</a><a href="en-vpn-speed-test.html" aria-current="page">Peak-hour test</a></nav>
+<a href="vpn-speed-test.html" class="lang" lang="zh-CN">简体中文</a>
+</div></header>
+<main>
+<div class="hero"><div class="wrap">
+<div class="copy"><h1>Test your VPN at peak hours</h1><p>A fast download can hide a stalled video call or an interrupted reply. Compare two runs on the same connection and keep the results.</p>
+<div class="buttons"><a class="action" href="#log">Log your results</a><a href="en-clash-subscription.html">Setup guide</a></div></div>
+<img class="plane" src="route.svg" alt="">
+</div></div>
+
+<article id="guide" class="wrap reading">
+<h2>Run the same task five times in each session</h2>
+<p>Use the same device, network, client and server. Load one page, play the same clip or ask your editor to explain the same public code sample. Do this five times in daylight and five times in the evening. A task can finish after several interruptions, so count those separately.</p>
+<p>Time each successful request until you see the first text or video frame. Enter the average wait in seconds, or leave it blank if none succeeded.</p>
+<form id="log" class="worksheet" onsubmit="return false"><fieldset><legend>Daytime</legend><div class="row"><label>Finished / 5<input type="number" min="0" max="5" required></label><label>Interruptions<input type="number" min="0" required></label><label>Avg. wait (s)<input type="number" min="0" step="any"></label></div></fieldset>
+<fieldset><legend>Evening</legend><div class="row"><label>Finished / 5<input type="number" min="0" max="5" required></label><label>Interruptions<input type="number" min="0" required></label><label>Avg. wait (s)<input type="number" min="0" step="any"></label></div></fieldset>
+<output aria-live="polite"></output><div class="buttons"><button type="button" disabled>Download CSV</button><button type="reset" class="secondary">Reset</button></div></form><p class="muted">This worksheet records your observations. It runs no network probes. Your data stays in this page, so download your results before leaving.</p>
+<h2>How to interpret a timeout</h2>
+<p>Imagine you finish five out of five coding requests during the day and two out of five in the evening. Repeat the evening test with another server, keeping everything else fixed. If both are slow, switch to a mobile hotspot and try the original server again.</p>
+<h2>Three results to keep separate</h2>
+<ol><li>A fast initial response can still be followed by a lost connection. Count full replies.</li><li>If the browser works but the editor times out, check its proxy settings before comparing servers.</li><li>Account quotas, permissions and service restrictions need their own notes. Do not count them as network failures.</li></ol>
+<p>A single evening is a snapshot. Repeat on another day before committing to a long plan.</p>
+</article>
+</main>
+<footer><div class="wrap">
+<p>A personal guide. Prices and performance examples are illustrative.</p>
+<a href="https://github.com/jichang-vpn-lab/best-vpn-for-china">GitHub</a>
+</div></footer>
+</body></html>

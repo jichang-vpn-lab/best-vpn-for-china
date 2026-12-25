@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clash 订阅怎么导入？Clash Verge Rev、FlClash 与小火箭使用教程</title>
+<meta name="description" content="从复制机场订阅链接到选中配置，按电脑、安卓和 iPhone 分别说明导入步骤，排查订阅更新失败、节点为空和节点全部超时。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Clash 订阅怎么导入？Clash Verge Rev、FlClash 与小火箭使用教程">
+<meta property="og:description" content="从复制机场订阅链接到选中配置，按电脑、安卓和 iPhone 分别说明导入步骤，排查订阅更新失败、节点为空和节点全部超时。">
+<meta property="og:locale" content="zh_CN">
+<link rel="canonical" href="https://jichang-vpn-lab.github.io/best-vpn-for-china/clash-subscription.html">
+<meta property="og:url" content="https://jichang-vpn-lab.github.io/best-vpn-for-china/clash-subscription.html">
+<link rel="alternate" hreflang="zh-CN" href="https://jichang-vpn-lab.github.io/best-vpn-for-china/clash-subscription.html">
+<link rel="alternate" hreflang="en" href="https://jichang-vpn-lab.github.io/best-vpn-for-china/en-clash-subscription.html">
+<link rel="alternate" hreflang="x-default" href="https://jichang-vpn-lab.github.io/best-vpn-for-china/clash-subscription.html">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="guide.css">
+<script src="guide.js" defer></script>
+</head>
+<body>
+<header><div class="wrap">
+<a href="index.html" class="brand"><img src="mark.svg" width="36" height="36" alt="">机场指南</a>
+<nav aria-label="主导航"><a href="index.html">选购指南</a><a href="clash-subscription.html" aria-current="page">订阅教程</a><a href="vpn-speed-test.html">晚高峰自测</a></nav>
+<a href="en-clash-subscription.html" class="lang" lang="en">English</a>
+</div></header>
+<main>
+<div class="hero"><div class="wrap">
+<div class="copy"><h1>Clash 订阅导入<br>与常见问题</h1><p>导入成功却看不到节点？先看客户端选中了哪个配置，再检查订阅格式和剩余流量。</p>
+<div class="buttons"><a class="action" href="#guide">查看导入步骤</a><a href="vpn-speed-test.html">晚高峰自测</a></div></div>
+<img class="plane" src="route.svg" alt="">
+</div></div>
+
+<article id="guide" class="wrap reading">
+<h2>先分清订阅链接、配置文件和登录网址</h2>
+<p>在服务商的用户中心选择你实际使用的客户端，优先尝试「一键导入」。如果没有唤起应用，再复制对应的完整订阅链接。浏览器地址栏里的登录网址、订阅二维码和配置文件用途不同。</p>
+<h2>电脑端 Clash Verge Rev 怎么导入？</h2>
+<ol><li>打开「订阅」，把完整链接粘贴到「订阅文件链接」，点击「导入」。</li><li>点击新出现的订阅卡片。对照名称和更新时间，确认当前使用的是新配置。</li><li>到「代理」页选择节点，保留规则模式，打开系统代理，再用浏览器访问常用页面。</li></ol>
+<h2>安卓 FlClash 怎么导入？</h2>
+<p>打开「配置」，在「添加」里选择「链接」。粘贴订阅地址并保存，选中新配置，回到首页连接。首次连接时核对 Android VPN 授权弹窗中的应用名称。</p>
+<h2>iPhone 小火箭怎么添加订阅？</h2>
+<p>Shadowrocket（小火箭）支持不同导入方式。先看服务商提供的是节点订阅还是完整配置，再按对应方式操作。</p>
+<ol><li>普通节点订阅通常从「首页」点「＋」，在类型里选 Subscribe，粘贴订阅地址并保存。</li><li>如果提供的是完整的远程配置文件，到「配置」页添加，下载完成后选中它。服务商提供的一键导入链接按站内提示打开。</li><li>回到首页查看节点，选择线路后连接。不要自行截断带参数的链接。</li></ol>
+<h2>Clash 节点全红、订阅更新失败怎么办？</h2>
+<table><thead><tr><th scope="col">现象</th><th scope="col">先检查</th><th scope="col">然后再试</th></tr>
+</thead>
+<tbody><tr><td>导入报错</td><td>有没有漏掉问号后面的参数，复制的是不是登录网址？</td><td>选择对应客户端的订阅格式，确认链接没有被重置。</td></tr>
+<tr><td>没有节点</td><td>新配置是否真的被选中？</td><td>检查剩余流量、到期日，以及客户端支持的协议。</td></tr>
+<tr><td>全部超时</td><td>先用浏览器打开常用网页，确认是否只有测速目标不可达。</td><td>同一节点换手机热点复测。一次只改一个条件。</td></tr>
+<tr><td>网页能开，终端不通</td><td>检查终端或编辑器是否读取系统代理。</td><td>若客户端支持，可在同一节点下切换 TUN 试一次。</td></tr>
+</tbody></table>
+<p>订阅链接和二维码要当作密码保管。如果误发到公开讨论区，先去服务商后台重置，再逐台更新。</p>
+<p class="muted">客户端资料　<a href="https://www.clashverge.dev/guide/quickstart.html">Clash Verge Rev</a> · <a href="https://github.com/concord-net/FlClash">FlClash</a> · <a href="https://apps.apple.com/us/app/shadowrocket/id932747118">Shadowrocket</a></p>
+</article>
+</main>
+<footer><div class="wrap">
+<p>个人维护的选购与使用指南。用量、价格和测试算例仅供参考。</p>
+<a href="https://github.com/jichang-vpn-lab/best-vpn-for-china">GitHub</a>
+</div></footer>
+</body></html>

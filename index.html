@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2027 机场推荐指南｜VPN 怎么选、Clash 订阅与流量计算</title>
+<meta name="description" content="看机场推荐时，月付和不限时流量包怎么选？按视频时长和设备用量估算每月流量，比较 VPN 客户端与 Clash 订阅，再用晚高峰记录表检查连接稳定性。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="2027 机场推荐指南｜VPN 怎么选、Clash 订阅与流量计算">
+<meta property="og:description" content="看机场推荐时，月付和不限时流量包怎么选？按视频时长和设备用量估算每月流量，比较 VPN 客户端与 Clash 订阅，再用晚高峰记录表检查连接稳定性。">
+<meta property="og:locale" content="zh_CN">
+<link rel="canonical" href="https://jichang-vpn-lab.github.io/best-vpn-for-china/">
+<meta property="og:url" content="https://jichang-vpn-lab.github.io/best-vpn-for-china/">
+<link rel="alternate" hreflang="zh-CN" href="https://jichang-vpn-lab.github.io/best-vpn-for-china/">
+<link rel="alternate" hreflang="en" href="https://jichang-vpn-lab.github.io/best-vpn-for-china/en.html">
+<link rel="alternate" hreflang="x-default" href="https://jichang-vpn-lab.github.io/best-vpn-for-china/">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="guide.css">
+<script src="guide.js" defer></script>
+</head>
+<body>
+<header><div class="wrap">
+<a href="index.html" class="brand"><img src="mark.svg" width="36" height="36" alt="">机场指南</a>
+<nav aria-label="主导航"><a href="index.html" aria-current="page">选购指南</a><a href="clash-subscription.html">订阅教程</a><a href="vpn-speed-test.html">晚高峰自测</a></nav>
+<a href="en.html" class="lang" lang="en">English</a>
+</div></header>
+<main>
+<div class="hero"><div class="wrap">
+<div class="copy"><h1>2027 机场推荐<br>与 VPN 选购指南</h1><p>100 GB 够不够用？晚高峰会不会掉线？从自己的设备和用量出发，挑一份适合你的订阅。</p>
+<div class="buttons"><a class="action" href="#calculator">算算每月流量</a><a href="vpn-speed-test.html">晚高峰自测</a></div>
+<aside class="project-note"><a class="recommend" href="https://anyfly.org/" target="_blank" rel="noopener">机场推荐 · AnyFly 未见之地</a><small class="disclosure">维护者与 AnyFly 有关联。</small></aside></div>
+<img class="plane" src="route.svg" alt="">
+</div></div>
+<section class="wrap section" id="calculator">
+<h2>机场流量计算器</h2>
+<p class="muted">只计算会经过代理的流量。示例按每月 30 天、1 倍流量计费估算。</p>
+<form id="estimate" class="calc">
+<div class="controls">
+<label><span class="row">每天看视频<strong id="duration">60 分钟</strong></span>
+<input name="minutes" type="range" min="0" max="300" step="5" value="60"></label>
+<label class="quality"><span class="row">每小时视频用量<select name="rate">
+<option value="0.7">中等画质 · 0.7 GB</option><option value="1">标清 · 1 GB</option><option selected value="3">高清 · 3 GB</option><option value="7">4K · 7 GB</option></select></span></label>
+<label><span class="row">每月其他用量<strong id="extra">20 GB</strong></span>
+<input name="other" type="range" min="0" max="500" step="5" value="20"></label>
+</div>
+<div class="ticket" aria-live="polite" aria-atomic="true">
+预计每月合计
+<strong class="amount"><b id="sum">110</b><span>GB</span></strong>
+<div class="meter" aria-hidden="true"><i style="width:82%"></i><i style="width:18%"></i></div>
+<div class="hint" id="breakdown">视频 90 GB + 其他用量 20 GB</div>
+<div class="split">预留 20% 后<strong id="margin">132 GB</strong></div>
+</div></form>
+<noscript>启用 JavaScript 后可调整示例，手算方法见下方。</noscript>
+<details class="formula"><summary>怎么算出来的？</summary>
+<p>每天观看分钟数 ÷ 60 × 每小时用量 × 30，再加上其他设备和应用每月经过代理的流量。预留 20% 是选套餐时的参考，结果向上取整。不同节点有不同倍率时，先把各自用量乘以倍率再相加。</p>
+<p>视频用量参考 <a href="https://help.netflix.com/en/node/87">Netflix 官方用量说明</a>中单台设备每小时的上限。其他平台、编码和实际画质都会影响用量，优先参考自己设备的记录。</p>
+</details>
+</section>
+<article id="guide" class="wrap reading">
+<h2>机场怎么选？先看你最常用的设备</h2>
+<p>这里说的「机场」是提供代理订阅的服务商。Clash Verge Rev、FlClash 和 Shadowrocket 是读取配置的客户端。买了客户端，还需要有兼容的服务才能连接。</p>
+<table><thead><tr><th scope="col">你的需求</th><th scope="col">优先考虑</th><th scope="col">试用时确认</th></tr>
+</thead>
+<tbody><tr><td>手机和电脑一起用</td><td>有对应系统的 VPN 应用，或支持两端客户端的订阅。</td><td>电脑播放视频时，用手机打开网页，检查会不会挤掉电脑连接。</td></tr>
+<tr><td>已经在用 Clash</td><td>能直接提供 Clash 订阅，并列出适配客户端的服务。</td><td><a href="clash-subscription.html">导入订阅</a>后选中新配置，查看所需地区和协议是否可用。</td></tr>
+<tr><td>iPhone 或 iPad</td><td>有 iOS 使用说明，且你所在的商店能下载对应应用。</td><td>先算上小火箭等第三方应用的费用，再比较套餐总价。</td></tr>
+<tr><td>AI 编程或远程办公</td><td>浏览器、编辑器和终端都能正常工作的连接方式。</td><td>在编辑器中连续发起几次请求，记录完整返回次数。账号权限和额度单独检查。</td></tr>
+</tbody></table>
+<h2>便宜机场、月付套餐和不限时流量包怎么比？</h2>
+<p>把同一段时间实际会花的钱除以用掉的流量。比如每月只用 20 GB，月付 15 元的 100 GB 套餐，实际每用 1 GB 花 0.75 元。如果 100 GB 不限时流量包卖 45 元，能用满五个月，平均每月 9 元。</p>
+<p>换成每月 80 GB，按五个月来算，月付一共 75 元，流量包要买四份，共 180 元。用量一变，划算的方案也会变。以上均为算例，购买前要确认有效期、重置日、节点倍率和续费价。</p>
+<h2>免费试用，先测晚高峰再决定</h2>
+<p>白天测一次，晚上在同一网络上再测一次。看看视频拖动后要等多久、语音通话会不会断、开发工具能不能返回完整结果。试用线路和付费线路如果不同，分别记录。</p>
+<p><a href="vpn-speed-test.html">打开机场测速记录表，比较两次结果并导出 CSV</a></p>
+<h2>常见问题</h2>
+<details><summary>一个月 100 GB 够用吗？</summary><p>每天看 1 小时高清视频，按每小时 3 GB 算，30 天约用 90 GB。剩下的 10 GB 还要分给网页、会议和下载。如果视频走直连，就不用把它算进机场流量。</p>
+</details>
+<details><summary>节点多的机场一定更稳定吗？</summary><p>节点数量看不出晚高峰有多少用户在共用线路。先测一条常用线路，再换备用线路做同样的事，确认主线路出问题时有没有可用的替代。</p>
+</details>
+<details><summary>买年付还是先月付？</summary><p>先用一个短周期核实自己的网络、常用应用、设备数和客服响应。再比较年付折扣、退款条件与未用完流量的处理方式。</p>
+</details>
+<details><summary>机场订阅链接可以发给别人检查吗？</summary><p>链接和二维码可能包含个人凭据。不要贴到公开讨论区、测速网站或在线转换工具。若已公开，尽快到服务商后台重置订阅并更新所有设备。</p>
+</details>
+</article>
+</main>
+<footer><div class="wrap">
+<p>个人维护的选购与使用指南。用量、价格和测试算例仅供参考。</p>
+<a href="https://github.com/jichang-vpn-lab/best-vpn-for-china">GitHub</a>
+</div></footer>
+</body></html>
